@@ -1,0 +1,47 @@
+{
+  "color": {
+    "bg": {
+      "default": {
+        "$type": "color",
+        "$value": "#ffffff"
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "{Primitives.gray.50}"
+      }
+    },
+    "text": {
+      "primary": {
+        "$type": "color",
+        "$value": "{Primitives.gray.900}"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "{Primitives.gray.500}"
+      }
+    },
+    "action": {
+      "primary": {
+        "$type": "color",
+        "$value": "{Primitives.blue.500}",
+        "$description": "Primary buttons and links"
+      },
+      "primary-hover": {
+        "$type": "color",
+        "$value": "{Primitives.blue.700}"
+      }
+    },
+    "border": {
+      "default": {
+        "$type": "color",
+        "$value": "{Primitives.gray.300}"
+      }
+    }
+  },
+  "space": {
+    "inset": {
+      "$type": "number",
+      "$value": "{Primitives.space.md}"
+    }
+  }
+}

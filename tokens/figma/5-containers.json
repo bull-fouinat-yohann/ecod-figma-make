@@ -1,0 +1,14 @@
+{
+  "container-padding-mobile": {
+    "$type": "number",
+    "$value": "{0. Primitives.Spacing.4 (16px)}"
+  },
+  "container-padding-desktop": {
+    "$type": "number",
+    "$value": "{0. Primitives.Spacing.8 (32px)}"
+  },
+  "container-max-width-desktop": {
+    "$type": "number",
+    "$value": "{0. Primitives.Spacing.320 (1,280px)}"
+  }
+}
