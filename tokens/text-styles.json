@@ -11,7 +11,9 @@
       "letterSpacing": {
         "unit": "PERCENT",
         "value": -1
-      }
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
     },
     "$type": "typography",
     "$description": "Page titles"
@@ -28,7 +30,9 @@
       "letterSpacing": {
         "unit": "PERCENT",
         "value": 0
-      }
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
     },
     "$type": "typography"
   },
@@ -44,7 +48,8 @@
         "unit": "PERCENT",
         "value": 2
       },
-      "textCase": "UPPER"
+      "textCase": "UPPER",
+      "textDecoration": "NONE"
     },
     "$type": "typography",
     "$extensions": {
@@ -52,5 +57,1229 @@
         "cssClass": "caption"
       }
     }
+  },
+  "Display 2xl - Regular": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 72,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 90
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display 2xl - Medium": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 72,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 90
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display 2xl - Semibold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 72,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 90
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display 2xl - Bold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 72,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 90
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display xl - Regular": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 60,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 72
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display xl - Medium": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 60,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 72
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display xl - Semibold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 60,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 72
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display xl - Bold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 60,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 72
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display lg - Regular": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 48,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 60
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display lg - Medium": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 48,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 60
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display lg - Semibold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 48,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 60
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display lg - Bold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 48,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 60
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display md - Regular": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 36,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 44
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display md - Medium": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 36,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 44
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display md - Semibold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 36,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 44
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display md - Bold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 36,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 44
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display sm - Regular": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 30,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 38
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display sm - Medium": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 30,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 38
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display sm - Semibold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 30,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 38
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display sm - Bold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 30,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 38
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display sm - Medium italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 30,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 38
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display xs - Regular": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 24,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 32
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display xs - Medium": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 24,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 32
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display xs - Semibold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 24,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 32
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display xs - Bold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 24,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 32
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Display xs - Medium italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 24,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 32
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text xl - Regular": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 30
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text xl - Medium": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 30
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text xl - Semibold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 30
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text xl - Bold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 30
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text xl - Regular italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 30
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text xl - Medium italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 30
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text xl - Semibold italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 30
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text xl - Bold italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 30
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text xl - Regular underlined": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 30
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE"
+    },
+    "$type": "typography"
+  },
+  "Text lg - Regular": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text lg - Medium": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text lg - Semibold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text lg - Bold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text lg - Regular italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text lg - Medium italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text lg - Semibold italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text lg - Bold italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text lg - Regular underlined": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE"
+    },
+    "$type": "typography"
+  },
+  "Text lg - Medium underlined": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE"
+    },
+    "$type": "typography"
+  },
+  "Text lg - Semibold underlined": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 28
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE"
+    },
+    "$type": "typography"
+  },
+  "Text md - Regular": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text md - Medium": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text md - Semibold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text md - Bold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text md - Regular italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text md - Medium italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text md - Semibold italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text md - Bold italic": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text md - Regular underlined": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE"
+    },
+    "$type": "typography"
+  },
+  "Text md - Medium underlined": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE"
+    },
+    "$type": "typography"
+  },
+  "Text md - Semibold underlined": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 24
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE"
+    },
+    "$type": "typography"
+  },
+  "Text sm - Regular": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text sm - Medium": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text sm-Semibold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text sm - Bold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text sm - Regular underlined": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE"
+    },
+    "$type": "typography"
+  },
+  "Text sm - Medium underlined": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE"
+    },
+    "$type": "typography"
+  },
+  "Text sm - Semibold underlined": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "UNDERLINE"
+    },
+    "$type": "typography"
+  },
+  "Text xs - Regular": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Regular",
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text xs - Medium": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Medium",
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text xs - Semibold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "SemiBold",
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
+  },
+  "Text xs - Bold": {
+    "$value": {
+      "fontFamily": "Manrope",
+      "fontWeight": "Bold",
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL",
+      "textDecoration": "NONE"
+    },
+    "$type": "typography"
   }
 }

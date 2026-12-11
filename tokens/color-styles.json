@@ -1,11 +1,56 @@
 {
+  "bg": {
+    "$value": [
+      {
+        "type": "GRADIENT_RADIAL",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "gradientStops": [
+          {
+            "color": {
+              "r": 0.11372549086809158,
+              "g": 0.18039216101169586,
+              "b": 0.16078431904315948,
+              "a": 1
+            },
+            "position": 0,
+            "boundVariables": {}
+          },
+          {
+            "color": {
+              "r": 0.11372549086809158,
+              "g": 0.14509804546833038,
+              "b": 0.14509804546833038,
+              "a": 1
+            },
+            "position": 1,
+            "boundVariables": {}
+          }
+        ],
+        "gradientTransform": [
+          [
+            6.123234262925839e-17,
+            1,
+            0
+          ],
+          [
+            -1,
+            6.123234262925839e-17,
+            1
+          ]
+        ]
+      }
+    ],
+    "$type": "color"
+  },
   "Brand-Primary": {
-    "$value": "#3B82F6",
+    "$value": "#3b82f6",
     "$type": "color",
     "$description": "Primary brand color style"
   },
   "Brand-Primary-Hover": {
-    "$value": "#1D4ED8",
+    "$value": "#1d4ed8",
     "$type": "color"
   },
   "Overlay-Scrim": {
